@@ -26,11 +26,12 @@ This boss battle is a mix of cooperative and competitive gameplay, with a scorin
     - Players throw calculators at the Hypostasis to damage it, causing its infinity symbol to "undraw" as its health decreases.  
 
 ### Revival Stage 1
-- The Hypostasis descends to rest in front of players, summoning **four blobs of questions** that begin circling it. These questions allow the Hypostasis to regenerate health.  
+- The Hypostasis descends to rest in front of players, summoning math problems as glowing blobs that begin circling it. These questions allow the Hypostasis to regenerate health.  
   - **Mechanics**:  
-    - Players have 15 seconds to interact with and solve the questions before they disappear.  
-    - If players fail or answer incorrectly, the Hypostasis heals for 25% of its health per unanswered question.  
-    - Solving a question pauses time, but players must answer within 10 seconds.  
+    - Players can touch the question blobs when they are close enough to reveal the problems and attempt to solve them within a 10-second limit.
+    - Players have approximately 15 seconds to interact with and solve each question before they all disappear completely, healing the Hypostasis for almost 25% of its health per unanswered question. Solving a question pauses time in favor of the 10 seconds players have to answer.  
+    - If players answer incorrectly, the Hypostasis automatically regains almost 25% of its health.  
+    - Pausing the game when a player is attempting to answer a question will reset the 10-second timer but also re-randomize the question to prevent cheating.
 
 ### Stage 2: Trigonometric Trial
 - Three neon panels of "JavaNOVAScript" (JavaScript-themed code) appear, each with unique obstacles:  
@@ -93,3 +94,4 @@ This boss battle is a mix of cooperative and competitive gameplay, with a scorin
 - Ms. Javanova’s dialogue references various games (*Geometry Dash*, *Just Shapes and Beats*, etc.) and coding (*JavaScript*).  
 - The appearance of the Hypostasis takes clear inspiration by Jake Walker's [*Math: Final Boss* Desmos graph](https://www.youtube.com/watch?v=Q0mqWGRF6aQ) and was redrawn into Vector to be easier to animate.
   - Similarly, its name is inspired by the Hypostasis enemies from Genshin Imapct.
+- The fight’s mechanics were heavily influenced by rhythm games and boss fights in titles like Cuphead and Geometry Dash.

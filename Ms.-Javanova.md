@@ -67,7 +67,7 @@ This boss battle is a mix of cooperative and competitive gameplay, with a scorin
 - "I'm not here to teach—I'm here to find who *actually* belongs in my class."  
 - "A quick quiz: what's *x* if *x* equals time you have left to turn back and time is less than zero?"  
 - "The *constant* here is my wrath. The *variable*? How long you last. Your final test begins now."  
-- "I'll teach you a lesson in subtraction... starting with your confidence. Prepare to face the ultimate theorem: the one that proves you're about to fail!"  
+- "I'll teach you a lesson in subtraction... starting with your confidence. Prepare to face ultimate theorem: the one that proves you're about to fail!"  
 - "Welcome to my domain. Here, I set range... and you're out of bounds. Prepare to be eliminated."  
 - "You didn’t follow PEMDAS? Say goodbye."  
 - "This is your last chance to solve for *x* before it marks your grave!"  
@@ -75,7 +75,7 @@ This boss battle is a mix of cooperative and competitive gameplay, with a scorin
 ### Miscellaneous Quotes
 - "‘9 plus 10 is 21!’ Okay, let's divide 21 by 7 and get Module Number *3*—Integral Inferno!"  
 - "Would a boomer know what triple spikes are? Learn to respect your elders, iPad kid!"  
-- "Domain Expansion: Division by Zero! This is the ultimate exit ticket—not just for this class, but all of eternity!"  
+- "Domain Expansion: Division by Zero! This is ultimate exit ticket—not just for this class, but all of eternity!"  
 
 ### Revival Quotes
 - "Ha ha! Did you *really* think you could escape this equation without showing your work?"  
@@ -94,4 +94,4 @@ This boss battle is a mix of cooperative and competitive gameplay, with a scorin
 - Ms. Javanova’s dialogue references various games (*Geometry Dash*, *Just Shapes and Beats*, etc.) and coding (*JavaScript*).  
 - The appearance of the Hypostasis takes clear inspiration by Jake Walker's [*Math: Final Boss* Desmos graph](https://www.youtube.com/watch?v=Q0mqWGRF6aQ) and was redrawn into Vector to be easier to animate.
   - Similarly, its name is inspired by the Hypostasis enemies from Genshin Imapct.
-- The fight’s mechanics were heavily influenced by rhythm games and boss fights in titles like Cuphead and Geometry Dash.
+- The fight’s mechanics were heavily influenced by rhythm games and boss fights in titles like *Cuphead* and *Geometry Dash*. A lot of it is also reminiscient of the Nameless Deity boss from modded *Terraria*, some of which was a complete coincidence, including the "Your final test begins now" line.

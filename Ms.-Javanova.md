@@ -1,3 +1,8 @@
+# Appearance & Personality
+Ms. Javanova is a stern, no-nonsense woman with a distinct appearance that reflects her personality and role as the Mathematics teacher. She has curly, light pinkish-beige hair that adds a touch of softness to her otherwise commanding presence. Her rectangular glasses rest neatly on her face, emphasizing her sharp and analytical demeanor, while her expression often conveys skepticism or disapproval. She wears a coral-pink long-sleeved top paired with a red and navy blue plaid skirt, blending a professional and traditional style. Her footwear consists of simple red flats.
+
+In the boss battle, she is often seen atop her Pytha Hypostasis creature, a radiant entity that blends symmetry, geometry, and abstract beauty into its design. At its core is a multi-layered, flower-like structure with vivid petals shifting between hues of pink, blue, and green, surrounding a glowing orb of immense power. Encircling the core is the shield—a clock-like halo adorned with geometric patterns, and the entity sports "wingtegrals"—wings made out of integrals. Two humanoid arms extend outward, one pure white and the other deep black, symbolizing duality such as order and chaos or light and darkness, while colorful streams of glowing particles cascade behind them like flowing equations or data. A starburst pattern of triangular outlines forms a geometric halo around the entity, adding complexity and depth, while the backdrop features a massive black hole.
+
 # Boss Battle
 
 **Ms. Javanova** is the sixth boss and eighth course in *School Shenanigans*'s **8th Grade** Story Mode path. This battle challenges players with complex, math-inspired mechanics and requires both strategic thinking and quick reflexes. Ms. Javanova, along with her Pytha Hypostasis, puts players through a multi-phase test of endurance, logic, and teamwork, blending humor, educational themes, and intense gameplay.
@@ -86,4 +91,5 @@ This boss battle is a mix of cooperative and competitive gameplay, with a scorin
 ## Trivia
 - The Hypostasis’s infinity symbol is really just a wavy line segment that looks like an infinity symbol. The concept of it "undrawing" is a nod to unraveling infinite math problems.
 - Ms. Javanova’s dialogue references various games (*Geometry Dash*, *Just Shapes and Beats*, etc.) and coding (*JavaScript*).  
-- The *Integral Inferno* stage is inspired by Jake Walker's [*Math: Final Boss* Desmos graph](https://www.youtube.com/watch?v=Q0mqWGRF6aQ).
+- The appearance of the Hypostasis takes clear inspiration by Jake Walker's [*Math: Final Boss* Desmos graph](https://www.youtube.com/watch?v=Q0mqWGRF6aQ) and was redrawn into Vector to be easier to animate.
+  - Similarly, its name is inspired by the Hypostasis enemies from Genshin Imapct.
